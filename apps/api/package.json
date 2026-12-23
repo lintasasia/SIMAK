@@ -20,7 +20,7 @@
     "adm-zip": "^0.6.1",
     "bcryptjs": "^3.0.2",
     "dotenv": "^16.5.0",
-    "drizzle-orm": "^0.44.2",
+    "drizzle-orm": "^0.45.2",
     "hono": "^4.13.26",
     "ioredis": "^6.0.0",
     "jose": "^6.0.11",
